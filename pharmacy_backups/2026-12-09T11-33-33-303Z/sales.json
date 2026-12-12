@@ -1,0 +1,82 @@
+[
+  {
+    "ID": 5,
+    "BRANCH_ID": 3,
+    "USER_ID": 21,
+    "CUSTOMER_ID": 7,
+    "SALE_DATE": "2026-12-08T15:24:07.000Z",
+    "TOTAL_AMOUNT": 960.5
+  },
+  {
+    "ID": 4,
+    "BRANCH_ID": 1,
+    "USER_ID": 2,
+    "CUSTOMER_ID": 4,
+    "SALE_DATE": "2026-12-08T15:09:04.000Z",
+    "TOTAL_AMOUNT": 365
+  },
+  {
+    "ID": 6,
+    "BRANCH_ID": 3,
+    "USER_ID": 21,
+    "CUSTOMER_ID": 7,
+    "SALE_DATE": "2026-12-08T15:24:23.000Z",
+    "TOTAL_AMOUNT": 1578.5
+  },
+  {
+    "ID": 7,
+    "BRANCH_ID": 3,
+    "USER_ID": 21,
+    "CUSTOMER_ID": 9,
+    "SALE_DATE": "2026-12-08T15:24:37.000Z",
+    "TOTAL_AMOUNT": 2185
+  },
+  {
+    "ID": 22,
+    "BRANCH_ID": 3,
+    "USER_ID": 21,
+    "CUSTOMER_ID": 10,
+    "SALE_DATE": "2026-12-09T05:28:10.000Z",
+    "TOTAL_AMOUNT": 1976
+  },
+  {
+    "ID": 21,
+    "BRANCH_ID": 1,
+    "USER_ID": 2,
+    "CUSTOMER_ID": 23,
+    "SALE_DATE": "2026-12-09T05:03:37.000Z",
+    "TOTAL_AMOUNT": 8039.5
+  },
+  {
+    "ID": 23,
+    "BRANCH_ID": 1,
+    "USER_ID": 3,
+    "CUSTOMER_ID": 4,
+    "SALE_DATE": "2026-12-09T07:35:18.000Z",
+    "TOTAL_AMOUNT": 3525.5
+  },
+  {
+    "ID": 1,
+    "BRANCH_ID": 1,
+    "USER_ID": 3,
+    "CUSTOMER_ID": 1,
+    "SALE_DATE": "2026-12-08T14:49:44.000Z",
+    "TOTAL_AMOUNT": 2581
+  },
+  {
+    "ID": 2,
+    "BRANCH_ID": 1,
+    "USER_ID": 3,
+    "CUSTOMER_ID": 1,
+    "SALE_DATE": "2026-12-08T14:50:49.000Z",
+    "TOTAL_AMOUNT": 3960.5
+  },
+  {
+    "ID": 3,
+    "BRANCH_ID": 1,
+    "USER_ID": 2,
+    "CUSTOMER_ID": 1,
+    "SALE_DATE": "2026-12-08T15:06:59.000Z",
+    "TOTAL_AMOUNT": 570.5
+  }
+]

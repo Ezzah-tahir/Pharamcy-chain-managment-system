@@ -1,0 +1,32 @@
+[
+  {
+    "ID": 41,
+    "NAME": "d watson",
+    "CITY": "wah cantt",
+    "PHONE": "03001234567"
+  },
+  {
+    "ID": 21,
+    "NAME": "PharmaCare Blue Area",
+    "CITY": "islamabad",
+    "PHONE": "03001234567"
+  },
+  {
+    "ID": 1,
+    "NAME": "Pharmacy - Rawalpindi",
+    "CITY": "Rawalpindi",
+    "PHONE": "051-1111111"
+  },
+  {
+    "ID": 2,
+    "NAME": "Pharmacy - Islamabad",
+    "CITY": "Islamabad",
+    "PHONE": "051-2222222"
+  },
+  {
+    "ID": 3,
+    "NAME": "Pharmacy - Lahore",
+    "CITY": "Lahore",
+    "PHONE": "042-3333333"
+  }
+]

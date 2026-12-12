@@ -1,0 +1,82 @@
+[
+  {
+    "ID": 21,
+    "NAME": "raila shaukat",
+    "EMAIL": "raila@gmail.com",
+    "PASSWORD_HASH": "$2b$10$AS6IaKvxoVtbzU8aMr3Tp.5g48kUOsTydoF3coc34lQ4AXHEBArK6",
+    "ROLE": "BRANCH_ADMIN",
+    "BRANCH_ID": 3,
+    "FAILED_ATTEMPTS": 0,
+    "LOCKED_UNTIL": null
+  },
+  {
+    "ID": 1,
+    "NAME": "Super Admin",
+    "EMAIL": "superadmin@pharmacychain.com",
+    "PASSWORD_HASH": "$2b$10$K2uClmw5RGOQy3yZFNMMJODk992lkiVb1ESW5TxitKOXNihUT2Km2",
+    "ROLE": "SUPER_ADMIN",
+    "BRANCH_ID": null,
+    "FAILED_ATTEMPTS": 0,
+    "LOCKED_UNTIL": null
+  },
+  {
+    "ID": 2,
+    "NAME": "Branch Admin 1",
+    "EMAIL": "branchadmin1@pharmacychain.com",
+    "PASSWORD_HASH": "$2b$10$BxfjnavMXA66WDpdpLENweqHoYhnwj3TeS1xvBBCADysV3CygnBSm",
+    "ROLE": "BRANCH_ADMIN",
+    "BRANCH_ID": 1,
+    "FAILED_ATTEMPTS": 0,
+    "LOCKED_UNTIL": null
+  },
+  {
+    "ID": 3,
+    "NAME": "Cashier 1",
+    "EMAIL": "user1@pharmacychain.com",
+    "PASSWORD_HASH": "$2b$10$xNeKUZEMjdeOsbp5ulfDSOLt2dQkU61v30aPsE3ZyyqqwQBV3uJyi",
+    "ROLE": "USER",
+    "BRANCH_ID": 1,
+    "FAILED_ATTEMPTS": 0,
+    "LOCKED_UNTIL": null
+  },
+  {
+    "ID": 4,
+    "NAME": "Branch Admin 2",
+    "EMAIL": "branchadmin2@pharmacychain.com",
+    "PASSWORD_HASH": "$2b$10$8.x1bQu9arayMXaz3jxD6O/L.gCUSn7tKb3OIsfwmW9TUziWwulay",
+    "ROLE": "BRANCH_ADMIN",
+    "BRANCH_ID": 2,
+    "FAILED_ATTEMPTS": 0,
+    "LOCKED_UNTIL": null
+  },
+  {
+    "ID": 5,
+    "NAME": "Cashier 2",
+    "EMAIL": "user2@pharmacychain.com",
+    "PASSWORD_HASH": "$2b$10$m2y8xc.JSHA/mnv.5fV/dedGGoTNAzSpNGbqx/3UPKMx5Z6Hox7JC",
+    "ROLE": "USER",
+    "BRANCH_ID": 2,
+    "FAILED_ATTEMPTS": 0,
+    "LOCKED_UNTIL": null
+  },
+  {
+    "ID": 6,
+    "NAME": "Branch Admin 3",
+    "EMAIL": "branchadmin3@pharmacychain.com",
+    "PASSWORD_HASH": "$2b$10$IJw5bnzLjDipPezJBlJZ4Od8YhuP5k9YpmzudDxuF7ha0IvpIamM2",
+    "ROLE": "BRANCH_ADMIN",
+    "BRANCH_ID": 3,
+    "FAILED_ATTEMPTS": 0,
+    "LOCKED_UNTIL": null
+  },
+  {
+    "ID": 7,
+    "NAME": "Cashier 3",
+    "EMAIL": "user3@pharmacychain.com",
+    "PASSWORD_HASH": "$2b$10$J.1gg1NlsmqvIyut/gPXWeHKOFnyeQ6d50b05vkZjR9aSbTuxwcoS",
+    "ROLE": "USER",
+    "BRANCH_ID": 3,
+    "FAILED_ATTEMPTS": 0,
+    "LOCKED_UNTIL": null
+  }
+]

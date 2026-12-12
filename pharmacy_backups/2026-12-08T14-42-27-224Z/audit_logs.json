@@ -1,0 +1,212 @@
+[
+  {
+    "ID": 28,
+    "USER_ID": 1,
+    "BRANCH_ID": 1,
+    "ACTION": "ADD_STOCK",
+    "TABLE_NAME": "stock",
+    "RECORD_ID": 21,
+    "LOG_TIMESTAMP": "2026-12-08T13:21:30.388Z",
+    "IP_ADDRESS": "::1"
+  },
+  {
+    "ID": 29,
+    "USER_ID": 1,
+    "BRANCH_ID": null,
+    "ACTION": "CREATE_SUPPLIER",
+    "TABLE_NAME": "suppliers",
+    "RECORD_ID": 21,
+    "LOG_TIMESTAMP": "2026-12-08T13:35:41.694Z",
+    "IP_ADDRESS": "::1"
+  },
+  {
+    "ID": 32,
+    "USER_ID": 1,
+    "BRANCH_ID": null,
+    "ACTION": "CREATE_CUSTOMER",
+    "TABLE_NAME": "customers",
+    "RECORD_ID": 1,
+    "LOG_TIMESTAMP": "2026-12-08T14:00:12.867Z",
+    "IP_ADDRESS": "::1"
+  },
+  {
+    "ID": 33,
+    "USER_ID": 1,
+    "BRANCH_ID": null,
+    "ACTION": "CREATE_CUSTOMER",
+    "TABLE_NAME": "customers",
+    "RECORD_ID": 2,
+    "LOG_TIMESTAMP": "2026-12-08T14:01:26.465Z",
+    "IP_ADDRESS": "::1"
+  },
+  {
+    "ID": 35,
+    "USER_ID": 1,
+    "BRANCH_ID": 21,
+    "ACTION": "CREATE_PURCHASE_ORDER",
+    "TABLE_NAME": "purchase_orders",
+    "RECORD_ID": 2,
+    "LOG_TIMESTAMP": "2026-12-08T14:04:24.436Z",
+    "IP_ADDRESS": "::1"
+  },
+  {
+    "ID": 36,
+    "USER_ID": 1,
+    "BRANCH_ID": 41,
+    "ACTION": "CREATE_PURCHASE_ORDER",
+    "TABLE_NAME": "purchase_orders",
+    "RECORD_ID": 3,
+    "LOG_TIMESTAMP": "2026-12-08T14:04:50.684Z",
+    "IP_ADDRESS": "::1"
+  },
+  {
+    "ID": 37,
+    "USER_ID": 1,
+    "BRANCH_ID": 41,
+    "ACTION": "RECEIVE_PURCHASE_ORDER",
+    "TABLE_NAME": "purchase_orders",
+    "RECORD_ID": 3,
+    "LOG_TIMESTAMP": "2026-12-08T14:05:45.775Z",
+    "IP_ADDRESS": "::1"
+  },
+  {
+    "ID": 34,
+    "USER_ID": 1,
+    "BRANCH_ID": 1,
+    "ACTION": "CREATE_PURCHASE_ORDER",
+    "TABLE_NAME": "purchase_orders",
+    "RECORD_ID": 1,
+    "LOG_TIMESTAMP": "2026-12-08T14:04:08.120Z",
+    "IP_ADDRESS": "::1"
+  },
+  {
+    "ID": 2,
+    "USER_ID": 1,
+    "BRANCH_ID": null,
+    "ACTION": "CREATE_BRANCH",
+    "TABLE_NAME": "branches",
+    "RECORD_ID": 21,
+    "LOG_TIMESTAMP": "2026-12-08T06:28:48.967Z",
+    "IP_ADDRESS": "::1"
+  },
+  {
+    "ID": 3,
+    "USER_ID": 1,
+    "BRANCH_ID": null,
+    "ACTION": "LOGIN_SUCCESS",
+    "TABLE_NAME": null,
+    "RECORD_ID": null,
+    "LOG_TIMESTAMP": "2026-12-08T06:29:35.687Z",
+    "IP_ADDRESS": "::1"
+  },
+  {
+    "ID": 25,
+    "USER_ID": 1,
+    "BRANCH_ID": null,
+    "ACTION": "LOGIN_SUCCESS",
+    "TABLE_NAME": null,
+    "RECORD_ID": null,
+    "LOG_TIMESTAMP": "2026-12-08T13:08:46.817Z",
+    "IP_ADDRESS": "::1"
+  },
+  {
+    "ID": 38,
+    "USER_ID": 1,
+    "BRANCH_ID": 1,
+    "ACTION": "CREATE_FINANCE_RECORD",
+    "TABLE_NAME": "finance_records",
+    "RECORD_ID": 1,
+    "LOG_TIMESTAMP": "2026-12-08T14:41:44.404Z",
+    "IP_ADDRESS": "::1"
+  },
+  {
+    "ID": 1,
+    "USER_ID": 1,
+    "BRANCH_ID": null,
+    "ACTION": "LOGIN_SUCCESS",
+    "TABLE_NAME": null,
+    "RECORD_ID": null,
+    "LOG_TIMESTAMP": "2026-12-08T06:13:09.139Z",
+    "IP_ADDRESS": "::1"
+  },
+  {
+    "ID": 21,
+    "USER_ID": 1,
+    "BRANCH_ID": null,
+    "ACTION": "LOGIN_SUCCESS",
+    "TABLE_NAME": null,
+    "RECORD_ID": null,
+    "LOG_TIMESTAMP": "2026-12-08T11:31:52.009Z",
+    "IP_ADDRESS": "::1"
+  },
+  {
+    "ID": 22,
+    "USER_ID": 1,
+    "BRANCH_ID": null,
+    "ACTION": "LOGIN_SUCCESS",
+    "TABLE_NAME": null,
+    "RECORD_ID": null,
+    "LOG_TIMESTAMP": "2026-12-08T11:46:42.487Z",
+    "IP_ADDRESS": "::1"
+  },
+  {
+    "ID": 23,
+    "USER_ID": 1,
+    "BRANCH_ID": null,
+    "ACTION": "LOGIN_SUCCESS",
+    "TABLE_NAME": null,
+    "RECORD_ID": null,
+    "LOG_TIMESTAMP": "2026-12-08T12:00:04.892Z",
+    "IP_ADDRESS": "::1"
+  },
+  {
+    "ID": 24,
+    "USER_ID": 1,
+    "BRANCH_ID": null,
+    "ACTION": "LOGIN_SUCCESS",
+    "TABLE_NAME": null,
+    "RECORD_ID": null,
+    "LOG_TIMESTAMP": "2026-12-08T12:56:44.066Z",
+    "IP_ADDRESS": "::1"
+  },
+  {
+    "ID": 26,
+    "USER_ID": 1,
+    "BRANCH_ID": null,
+    "ACTION": "CREATE_BRANCH",
+    "TABLE_NAME": "branches",
+    "RECORD_ID": 41,
+    "LOG_TIMESTAMP": "2026-12-08T13:09:33.796Z",
+    "IP_ADDRESS": "::1"
+  },
+  {
+    "ID": 27,
+    "USER_ID": 1,
+    "BRANCH_ID": null,
+    "ACTION": "CREATE_USER",
+    "TABLE_NAME": "users",
+    "RECORD_ID": 21,
+    "LOG_TIMESTAMP": "2026-12-08T13:13:59.107Z",
+    "IP_ADDRESS": "::1"
+  },
+  {
+    "ID": 30,
+    "USER_ID": 1,
+    "BRANCH_ID": null,
+    "ACTION": "LOGIN_SUCCESS",
+    "TABLE_NAME": null,
+    "RECORD_ID": null,
+    "LOG_TIMESTAMP": "2026-12-08T13:45:09.257Z",
+    "IP_ADDRESS": "::1"
+  },
+  {
+    "ID": 31,
+    "USER_ID": 1,
+    "BRANCH_ID": null,
+    "ACTION": "LOGIN_SUCCESS",
+    "TABLE_NAME": null,
+    "RECORD_ID": null,
+    "LOG_TIMESTAMP": "2026-12-08T13:59:54.545Z",
+    "IP_ADDRESS": "::1"
+  }
+]

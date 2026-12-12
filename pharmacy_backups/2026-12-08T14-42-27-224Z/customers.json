@@ -1,0 +1,14 @@
+[
+  {
+    "ID": 1,
+    "NAME": "ali khan",
+    "PHONE": "0303829898",
+    "BRANCH_ID": 1
+  },
+  {
+    "ID": 2,
+    "NAME": "usman",
+    "PHONE": "031247728294",
+    "BRANCH_ID": 21
+  }
+]

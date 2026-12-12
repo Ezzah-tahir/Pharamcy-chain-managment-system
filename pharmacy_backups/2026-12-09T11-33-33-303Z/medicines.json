@@ -1,0 +1,184 @@
+[
+  {
+    "ID": 21,
+    "NAME": "calpot 120mg",
+    "CATEGORY": "Syrup",
+    "UNIT_PRICE": 180,
+    "REQUIRES_PRESCRIPTION": 0
+  },
+  {
+    "ID": 22,
+    "NAME": "Flagyl 400 mg",
+    "CATEGORY": "Tablet",
+    "UNIT_PRICE": 35,
+    "REQUIRES_PRESCRIPTION": 1
+  },
+  {
+    "ID": 23,
+    "NAME": "OmePrazole 20mg",
+    "CATEGORY": "Capsule",
+    "UNIT_PRICE": 18,
+    "REQUIRES_PRESCRIPTION": 0
+  },
+  {
+    "ID": 25,
+    "NAME": "Vitamin C 500 mg",
+    "CATEGORY": "Tablet",
+    "UNIT_PRICE": 8,
+    "REQUIRES_PRESCRIPTION": 0
+  },
+  {
+    "ID": 27,
+    "NAME": "Cetirizine 10mg",
+    "CATEGORY": "Tablet",
+    "UNIT_PRICE": 10,
+    "REQUIRES_PRESCRIPTION": 0
+  },
+  {
+    "ID": 28,
+    "NAME": "Azithromycin 500 mg",
+    "CATEGORY": "Tablet",
+    "UNIT_PRICE": 95,
+    "REQUIRES_PRESCRIPTION": 1
+  },
+  {
+    "ID": 29,
+    "NAME": "Cough relief syrup",
+    "CATEGORY": "Syrup",
+    "UNIT_PRICE": 160,
+    "REQUIRES_PRESCRIPTION": 0
+  },
+  {
+    "ID": 30,
+    "NAME": "Loratadin 10 mg",
+    "CATEGORY": "Tablet",
+    "UNIT_PRICE": 14,
+    "REQUIRES_PRESCRIPTION": 0
+  },
+  {
+    "ID": 31,
+    "NAME": "Folic Acid 5 mg",
+    "CATEGORY": "Tablet",
+    "UNIT_PRICE": 20,
+    "REQUIRES_PRESCRIPTION": 0
+  },
+  {
+    "ID": 32,
+    "NAME": "Calcium+D3",
+    "CATEGORY": "Supplement",
+    "UNIT_PRICE": 22,
+    "REQUIRES_PRESCRIPTION": 0
+  },
+  {
+    "ID": 39,
+    "NAME": "Atorvastatin 10 mg",
+    "CATEGORY": "Tablet",
+    "UNIT_PRICE": 28,
+    "REQUIRES_PRESCRIPTION": 1
+  },
+  {
+    "ID": 40,
+    "NAME": "Salbutamol inhaler",
+    "CATEGORY": "Inhaler",
+    "UNIT_PRICE": 260,
+    "REQUIRES_PRESCRIPTION": 1
+  },
+  {
+    "ID": 41,
+    "NAME": "Mupirocin ointment",
+    "CATEGORY": "Ointment",
+    "UNIT_PRICE": 190,
+    "REQUIRES_PRESCRIPTION": 0
+  },
+  {
+    "ID": 24,
+    "NAME": "Metformin 500mg",
+    "CATEGORY": "Tablet",
+    "UNIT_PRICE": 12,
+    "REQUIRES_PRESCRIPTION": 1
+  },
+  {
+    "ID": 26,
+    "NAME": "ORS Sachet",
+    "CATEGORY": "Rehydration",
+    "UNIT_PRICE": 45,
+    "REQUIRES_PRESCRIPTION": 0
+  },
+  {
+    "ID": 33,
+    "NAME": "Diclophenac 50 mg",
+    "CATEGORY": "Tablet",
+    "UNIT_PRICE": 16,
+    "REQUIRES_PRESCRIPTION": 1
+  },
+  {
+    "ID": 34,
+    "NAME": "Antacid suspension",
+    "CATEGORY": "suspension",
+    "UNIT_PRICE": 125,
+    "REQUIRES_PRESCRIPTION": 0
+  },
+  {
+    "ID": 35,
+    "NAME": "Mulitvitamin Tablet",
+    "CATEGORY": "Supplement",
+    "UNIT_PRICE": 20,
+    "REQUIRES_PRESCRIPTION": 0
+  },
+  {
+    "ID": 36,
+    "NAME": "Loperamide 2 mg",
+    "CATEGORY": "Capsule",
+    "UNIT_PRICE": 45,
+    "REQUIRES_PRESCRIPTION": 0
+  },
+  {
+    "ID": 37,
+    "NAME": "Amlodipine 5 mg",
+    "CATEGORY": "Tablet",
+    "UNIT_PRICE": 15,
+    "REQUIRES_PRESCRIPTION": 1
+  },
+  {
+    "ID": 38,
+    "NAME": "Losartan 50 mg",
+    "CATEGORY": "Tablet",
+    "UNIT_PRICE": 24,
+    "REQUIRES_PRESCRIPTION": 1
+  },
+  {
+    "ID": 1,
+    "NAME": "Panadol 500mg",
+    "CATEGORY": "Analgesic",
+    "UNIT_PRICE": 25.5,
+    "REQUIRES_PRESCRIPTION": 0
+  },
+  {
+    "ID": 2,
+    "NAME": "Augmentin 625mg",
+    "CATEGORY": "Antibiotic",
+    "UNIT_PRICE": 350,
+    "REQUIRES_PRESCRIPTION": 1
+  },
+  {
+    "ID": 3,
+    "NAME": "Disprin",
+    "CATEGORY": "Analgesic",
+    "UNIT_PRICE": 15,
+    "REQUIRES_PRESCRIPTION": 0
+  },
+  {
+    "ID": 4,
+    "NAME": "Brufen 400mg",
+    "CATEGORY": "NSAID",
+    "UNIT_PRICE": 60,
+    "REQUIRES_PRESCRIPTION": 0
+  },
+  {
+    "ID": 5,
+    "NAME": "Zyrtec",
+    "CATEGORY": "Antihistamine",
+    "UNIT_PRICE": 120,
+    "REQUIRES_PRESCRIPTION": 0
+  }
+]

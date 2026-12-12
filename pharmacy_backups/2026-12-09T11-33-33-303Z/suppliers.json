@@ -1,0 +1,42 @@
+[
+  {
+    "ID": 22,
+    "NAME": "watson supplier",
+    "CONTACT": "03001234567"
+  },
+  {
+    "ID": 21,
+    "NAME": "Test Pharma Suppliers",
+    "CONTACT": "03001234567"
+  },
+  {
+    "ID": 41,
+    "NAME": "Healthcare Distributors",
+    "CONTACT": "03001234567"
+  },
+  {
+    "ID": 42,
+    "NAME": "National Medical Traders",
+    "CONTACT": "03214929874"
+  },
+  {
+    "ID": 43,
+    "NAME": "Pharama Link Traders",
+    "CONTACT": "03001234567"
+  },
+  {
+    "ID": 44,
+    "NAME": "Medico Whole Sale",
+    "CONTACT": "03128647890"
+  },
+  {
+    "ID": 45,
+    "NAME": "Care Plus Distributors",
+    "CONTACT": "031285739247"
+  },
+  {
+    "ID": 1,
+    "NAME": "MediSupply Pakistan",
+    "CONTACT": "0300-1234567"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "ID": 1,
+    "BRANCH_ID": 1,
+    "SUPPLIER_ID": 1,
+    "ORDER_DATE": "2026-12-08T14:04:08.000Z",
+    "STATUS": "PENDING"
+  },
+  {
+    "ID": 2,
+    "BRANCH_ID": 21,
+    "SUPPLIER_ID": 21,
+    "ORDER_DATE": "2026-12-08T14:04:24.000Z",
+    "STATUS": "PENDING"
+  },
+  {
+    "ID": 3,
+    "BRANCH_ID": 41,
+    "SUPPLIER_ID": 1,
+    "ORDER_DATE": "2026-12-08T14:04:50.000Z",
+    "STATUS": "RECEIVED"
+  }
+]

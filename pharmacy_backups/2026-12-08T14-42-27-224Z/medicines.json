@@ -1,0 +1,37 @@
+[
+  {
+    "ID": 1,
+    "NAME": "Panadol 500mg",
+    "CATEGORY": "Analgesic",
+    "UNIT_PRICE": 25.5,
+    "REQUIRES_PRESCRIPTION": 0
+  },
+  {
+    "ID": 2,
+    "NAME": "Augmentin 625mg",
+    "CATEGORY": "Antibiotic",
+    "UNIT_PRICE": 350,
+    "REQUIRES_PRESCRIPTION": 1
+  },
+  {
+    "ID": 3,
+    "NAME": "Disprin",
+    "CATEGORY": "Analgesic",
+    "UNIT_PRICE": 15,
+    "REQUIRES_PRESCRIPTION": 0
+  },
+  {
+    "ID": 4,
+    "NAME": "Brufen 400mg",
+    "CATEGORY": "NSAID",
+    "UNIT_PRICE": 60,
+    "REQUIRES_PRESCRIPTION": 0
+  },
+  {
+    "ID": 5,
+    "NAME": "Zyrtec",
+    "CATEGORY": "Antihistamine",
+    "UNIT_PRICE": 120,
+    "REQUIRES_PRESCRIPTION": 0
+  }
+]

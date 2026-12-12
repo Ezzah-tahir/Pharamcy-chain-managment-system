@@ -1,0 +1,16 @@
+[
+  {
+    "ID": 1,
+    "PERFORMED_BY": 1,
+    "BACKUP_DATE": "2026-12-08T14:42:27.593Z",
+    "FILE_LOCATION": "D:\\UNIVERSITY\\SEMESTERS\\7th semester\\Enterprise System and Services\\Semester project\\project-version-2\\pharmacy_backups\\2026-12-08T14-42-27-224Z",
+    "STATUS": "SUCCESS"
+  },
+  {
+    "ID": 21,
+    "PERFORMED_BY": 1,
+    "BACKUP_DATE": "2026-12-09T07:48:34.937Z",
+    "FILE_LOCATION": "D:\\UNIVERSITY\\SEMESTERS\\7th semester\\Enterprise System and Services\\Semester project\\project-version-2 - Copy\\pharmacy_backups\\2026-12-09T07-48-34-663Z",
+    "STATUS": "SUCCESS"
+  }
+]

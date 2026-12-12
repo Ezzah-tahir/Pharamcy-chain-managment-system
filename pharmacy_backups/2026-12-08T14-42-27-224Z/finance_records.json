@@ -1,0 +1,10 @@
+[
+  {
+    "ID": 1,
+    "BRANCH_ID": 1,
+    "CATEGORY": "INCOME",
+    "AMOUNT": 10000,
+    "RECORD_DATE": "2026-12-08T14:41:44.000Z",
+    "DESCRIPTION": "branch income"
+  }
+]

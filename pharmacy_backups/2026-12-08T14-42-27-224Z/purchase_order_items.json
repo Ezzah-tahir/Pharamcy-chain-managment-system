@@ -1,0 +1,23 @@
+[
+  {
+    "ID": 1,
+    "PO_ID": 1,
+    "MEDICINE_ID": 1,
+    "QUANTITY": 20,
+    "UNIT_COST": 25.5
+  },
+  {
+    "ID": 2,
+    "PO_ID": 2,
+    "MEDICINE_ID": 1,
+    "QUANTITY": 24,
+    "UNIT_COST": 25.5
+  },
+  {
+    "ID": 3,
+    "PO_ID": 3,
+    "MEDICINE_ID": 3,
+    "QUANTITY": 36,
+    "UNIT_COST": 25.55
+  }
+]

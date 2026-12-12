@@ -1,0 +1,82 @@
+[
+  {
+    "ID": 1,
+    "BRANCH_ID": 1,
+    "CATEGORY": "INCOME",
+    "AMOUNT": 10000,
+    "RECORD_DATE": "2026-12-08T14:41:44.000Z",
+    "DESCRIPTION": "branch income"
+  },
+  {
+    "ID": 3,
+    "BRANCH_ID": 3,
+    "CATEGORY": "INCOME",
+    "AMOUNT": 7000,
+    "RECORD_DATE": "2026-12-08T15:25:43.000Z",
+    "DESCRIPTION": "xyz"
+  },
+  {
+    "ID": 21,
+    "BRANCH_ID": 21,
+    "CATEGORY": "INCOME",
+    "AMOUNT": 10000,
+    "RECORD_DATE": "2026-12-09T04:58:34.000Z",
+    "DESCRIPTION": "Demo"
+  },
+  {
+    "ID": 23,
+    "BRANCH_ID": 3,
+    "CATEGORY": "EXPENSE",
+    "AMOUNT": 45000,
+    "RECORD_DATE": "2026-12-09T04:59:51.000Z",
+    "DESCRIPTION": "Staff Salary"
+  },
+  {
+    "ID": 2,
+    "BRANCH_ID": 1,
+    "CATEGORY": "EXPENSE",
+    "AMOUNT": 20000,
+    "RECORD_DATE": "2026-12-08T15:11:31.000Z",
+    "DESCRIPTION": "random"
+  },
+  {
+    "ID": 4,
+    "BRANCH_ID": 3,
+    "CATEGORY": "EXPENSE",
+    "AMOUNT": 3000,
+    "RECORD_DATE": "2026-12-08T15:26:06.000Z",
+    "DESCRIPTION": "byhhy"
+  },
+  {
+    "ID": 26,
+    "BRANCH_ID": 1,
+    "CATEGORY": "INCOME",
+    "AMOUNT": 8900,
+    "RECORD_DATE": "2026-12-09T05:06:03.000Z",
+    "DESCRIPTION": "sale"
+  },
+  {
+    "ID": 22,
+    "BRANCH_ID": 2,
+    "CATEGORY": "EXPENSE",
+    "AMOUNT": 8000,
+    "RECORD_DATE": "2026-12-09T04:59:27.000Z",
+    "DESCRIPTION": "Electricity Bill"
+  },
+  {
+    "ID": 24,
+    "BRANCH_ID": 3,
+    "CATEGORY": "EXPENSE",
+    "AMOUNT": 3000,
+    "RECORD_DATE": "2026-12-09T05:00:09.000Z",
+    "DESCRIPTION": "Internet Bill"
+  },
+  {
+    "ID": 25,
+    "BRANCH_ID": 1,
+    "CATEGORY": "EXPENSE",
+    "AMOUNT": 5000,
+    "RECORD_DATE": "2026-12-09T05:00:28.000Z",
+    "DESCRIPTION": "Maintennce"
+  }
+]

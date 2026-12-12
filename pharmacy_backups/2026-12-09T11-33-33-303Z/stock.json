@@ -1,0 +1,386 @@
+[
+  {
+    "ID": 24,
+    "BRANCH_ID": 3,
+    "MEDICINE_ID": 1,
+    "QUANTITY": 22,
+    "BATCH_NO": "test-b002",
+    "EXPIRY_DATE": "2026-12-07T19:00:00.000Z"
+  },
+  {
+    "ID": 62,
+    "BRANCH_ID": 3,
+    "MEDICINE_ID": 34,
+    "QUANTITY": 98,
+    "BATCH_NO": "Demo-B006",
+    "EXPIRY_DATE": "2029-02-19T19:00:00.000Z"
+  },
+  {
+    "ID": 63,
+    "BRANCH_ID": 3,
+    "MEDICINE_ID": 35,
+    "QUANTITY": 48,
+    "BATCH_NO": "Demo-B006",
+    "EXPIRY_DATE": "2027-10-03T19:00:00.000Z"
+  },
+  {
+    "ID": 65,
+    "BRANCH_ID": 1,
+    "MEDICINE_ID": 37,
+    "QUANTITY": 250,
+    "BATCH_NO": "Demo-B008",
+    "EXPIRY_DATE": "2028-03-22T19:00:00.000Z"
+  },
+  {
+    "ID": 67,
+    "BRANCH_ID": 3,
+    "MEDICINE_ID": 39,
+    "QUANTITY": 21,
+    "BATCH_NO": "B-102",
+    "EXPIRY_DATE": "2027-08-28T19:00:00.000Z"
+  },
+  {
+    "ID": 70,
+    "BRANCH_ID": 3,
+    "MEDICINE_ID": 23,
+    "QUANTITY": 48,
+    "BATCH_NO": "B-124",
+    "EXPIRY_DATE": "2030-12-30T19:00:00.000Z"
+  },
+  {
+    "ID": 71,
+    "BRANCH_ID": 3,
+    "MEDICINE_ID": 25,
+    "QUANTITY": 98,
+    "BATCH_NO": "Demo-B009",
+    "EXPIRY_DATE": "2028-03-20T19:00:00.000Z"
+  },
+  {
+    "ID": 73,
+    "BRANCH_ID": 3,
+    "MEDICINE_ID": 29,
+    "QUANTITY": 78,
+    "BATCH_NO": "B-125",
+    "EXPIRY_DATE": "2030-04-22T19:00:00.000Z"
+  },
+  {
+    "ID": 45,
+    "BRANCH_ID": 21,
+    "MEDICINE_ID": 31,
+    "QUANTITY": 50,
+    "BATCH_NO": null,
+    "EXPIRY_DATE": null
+  },
+  {
+    "ID": 46,
+    "BRANCH_ID": 21,
+    "MEDICINE_ID": 34,
+    "QUANTITY": 20,
+    "BATCH_NO": null,
+    "EXPIRY_DATE": null
+  },
+  {
+    "ID": 47,
+    "BRANCH_ID": 21,
+    "MEDICINE_ID": 41,
+    "QUANTITY": 20,
+    "BATCH_NO": null,
+    "EXPIRY_DATE": null
+  },
+  {
+    "ID": 74,
+    "BRANCH_ID": 41,
+    "MEDICINE_ID": 32,
+    "QUANTITY": 60,
+    "BATCH_NO": null,
+    "EXPIRY_DATE": null
+  },
+  {
+    "ID": 75,
+    "BRANCH_ID": 41,
+    "MEDICINE_ID": 27,
+    "QUANTITY": 50,
+    "BATCH_NO": null,
+    "EXPIRY_DATE": null
+  },
+  {
+    "ID": 22,
+    "BRANCH_ID": 41,
+    "MEDICINE_ID": 3,
+    "QUANTITY": 36,
+    "BATCH_NO": null,
+    "EXPIRY_DATE": null
+  },
+  {
+    "ID": 41,
+    "BRANCH_ID": 2,
+    "MEDICINE_ID": 2,
+    "QUANTITY": 80,
+    "BATCH_NO": "Demo-B002",
+    "EXPIRY_DATE": "2027-10-29T19:00:00.000Z"
+  },
+  {
+    "ID": 42,
+    "BRANCH_ID": 3,
+    "MEDICINE_ID": 3,
+    "QUANTITY": 25,
+    "BATCH_NO": "Demo-B003",
+    "EXPIRY_DATE": "2027-12-30T19:00:00.000Z"
+  },
+  {
+    "ID": 43,
+    "BRANCH_ID": 1,
+    "MEDICINE_ID": 29,
+    "QUANTITY": 25,
+    "BATCH_NO": "Demo-B004",
+    "EXPIRY_DATE": "2027-03-09T19:00:00.000Z"
+  },
+  {
+    "ID": 76,
+    "BRANCH_ID": 3,
+    "MEDICINE_ID": 29,
+    "QUANTITY": 20,
+    "BATCH_NO": null,
+    "EXPIRY_DATE": null
+  },
+  {
+    "ID": 78,
+    "BRANCH_ID": 1,
+    "MEDICINE_ID": 5,
+    "QUANTITY": 20,
+    "BATCH_NO": null,
+    "EXPIRY_DATE": null
+  },
+  {
+    "ID": 25,
+    "BRANCH_ID": 3,
+    "MEDICINE_ID": 3,
+    "QUANTITY": 0,
+    "BATCH_NO": "test-b003",
+    "EXPIRY_DATE": "2027-01-08T19:00:00.000Z"
+  },
+  {
+    "ID": 44,
+    "BRANCH_ID": 1,
+    "MEDICINE_ID": 32,
+    "QUANTITY": 67,
+    "BATCH_NO": "Demo-B005",
+    "EXPIRY_DATE": "2027-08-01T19:00:00.000Z"
+  },
+  {
+    "ID": 61,
+    "BRANCH_ID": 3,
+    "MEDICINE_ID": 22,
+    "QUANTITY": 98,
+    "BATCH_NO": null,
+    "EXPIRY_DATE": null
+  },
+  {
+    "ID": 64,
+    "BRANCH_ID": 3,
+    "MEDICINE_ID": 36,
+    "QUANTITY": 48,
+    "BATCH_NO": "Demo-007",
+    "EXPIRY_DATE": "2029-10-19T19:00:00.000Z"
+  },
+  {
+    "ID": 66,
+    "BRANCH_ID": 3,
+    "MEDICINE_ID": 38,
+    "QUANTITY": 208,
+    "BATCH_NO": "B-120",
+    "EXPIRY_DATE": "2029-07-20T19:00:00.000Z"
+  },
+  {
+    "ID": 68,
+    "BRANCH_ID": 3,
+    "MEDICINE_ID": 40,
+    "QUANTITY": 50,
+    "BATCH_NO": "B-123",
+    "EXPIRY_DATE": "2030-07-23T19:00:00.000Z"
+  },
+  {
+    "ID": 69,
+    "BRANCH_ID": 3,
+    "MEDICINE_ID": 41,
+    "QUANTITY": 40,
+    "BATCH_NO": "B-140",
+    "EXPIRY_DATE": "2028-09-29T19:00:00.000Z"
+  },
+  {
+    "ID": 72,
+    "BRANCH_ID": 3,
+    "MEDICINE_ID": 31,
+    "QUANTITY": 98,
+    "BATCH_NO": "B1030",
+    "EXPIRY_DATE": "2029-05-22T19:00:00.000Z"
+  },
+  {
+    "ID": 77,
+    "BRANCH_ID": 41,
+    "MEDICINE_ID": 2,
+    "QUANTITY": 10,
+    "BATCH_NO": null,
+    "EXPIRY_DATE": null
+  },
+  {
+    "ID": 1,
+    "BRANCH_ID": 1,
+    "MEDICINE_ID": 1,
+    "QUANTITY": 78,
+    "BATCH_NO": "B11",
+    "EXPIRY_DATE": "2027-06-29T19:00:00.000Z"
+  },
+  {
+    "ID": 2,
+    "BRANCH_ID": 1,
+    "MEDICINE_ID": 2,
+    "QUANTITY": 62,
+    "BATCH_NO": "B12",
+    "EXPIRY_DATE": "2027-06-29T19:00:00.000Z"
+  },
+  {
+    "ID": 3,
+    "BRANCH_ID": 1,
+    "MEDICINE_ID": 3,
+    "QUANTITY": 67,
+    "BATCH_NO": "B13",
+    "EXPIRY_DATE": "2027-06-29T19:00:00.000Z"
+  },
+  {
+    "ID": 4,
+    "BRANCH_ID": 1,
+    "MEDICINE_ID": 4,
+    "QUANTITY": 80,
+    "BATCH_NO": "B14",
+    "EXPIRY_DATE": "2027-06-29T19:00:00.000Z"
+  },
+  {
+    "ID": 5,
+    "BRANCH_ID": 1,
+    "MEDICINE_ID": 5,
+    "QUANTITY": 77,
+    "BATCH_NO": "B15",
+    "EXPIRY_DATE": "2027-06-29T19:00:00.000Z"
+  },
+  {
+    "ID": 6,
+    "BRANCH_ID": 2,
+    "MEDICINE_ID": 1,
+    "QUANTITY": 100,
+    "BATCH_NO": "B21",
+    "EXPIRY_DATE": "2027-06-29T19:00:00.000Z"
+  },
+  {
+    "ID": 7,
+    "BRANCH_ID": 2,
+    "MEDICINE_ID": 2,
+    "QUANTITY": 100,
+    "BATCH_NO": "B22",
+    "EXPIRY_DATE": "2027-06-29T19:00:00.000Z"
+  },
+  {
+    "ID": 8,
+    "BRANCH_ID": 2,
+    "MEDICINE_ID": 3,
+    "QUANTITY": 100,
+    "BATCH_NO": "B23",
+    "EXPIRY_DATE": "2027-06-29T19:00:00.000Z"
+  },
+  {
+    "ID": 9,
+    "BRANCH_ID": 2,
+    "MEDICINE_ID": 4,
+    "QUANTITY": 100,
+    "BATCH_NO": "B24",
+    "EXPIRY_DATE": "2027-06-29T19:00:00.000Z"
+  },
+  {
+    "ID": 10,
+    "BRANCH_ID": 2,
+    "MEDICINE_ID": 5,
+    "QUANTITY": 100,
+    "BATCH_NO": "B25",
+    "EXPIRY_DATE": "2027-06-29T19:00:00.000Z"
+  },
+  {
+    "ID": 11,
+    "BRANCH_ID": 3,
+    "MEDICINE_ID": 1,
+    "QUANTITY": 98,
+    "BATCH_NO": "B31",
+    "EXPIRY_DATE": "2027-06-29T19:00:00.000Z"
+  },
+  {
+    "ID": 12,
+    "BRANCH_ID": 3,
+    "MEDICINE_ID": 2,
+    "QUANTITY": 81,
+    "BATCH_NO": "B32",
+    "EXPIRY_DATE": "2027-06-29T19:00:00.000Z"
+  },
+  {
+    "ID": 13,
+    "BRANCH_ID": 3,
+    "MEDICINE_ID": 3,
+    "QUANTITY": 61,
+    "BATCH_NO": "B33",
+    "EXPIRY_DATE": "2027-06-29T19:00:00.000Z"
+  },
+  {
+    "ID": 14,
+    "BRANCH_ID": 3,
+    "MEDICINE_ID": 4,
+    "QUANTITY": 91,
+    "BATCH_NO": "B34",
+    "EXPIRY_DATE": "2027-06-29T19:00:00.000Z"
+  },
+  {
+    "ID": 15,
+    "BRANCH_ID": 3,
+    "MEDICINE_ID": 5,
+    "QUANTITY": 90,
+    "BATCH_NO": "B35",
+    "EXPIRY_DATE": "2027-06-29T19:00:00.000Z"
+  },
+  {
+    "ID": 21,
+    "BRANCH_ID": 1,
+    "MEDICINE_ID": 1,
+    "QUANTITY": 100,
+    "BATCH_NO": "TEST-B001",
+    "EXPIRY_DATE": "2027-12-29T19:00:00.000Z"
+  },
+  {
+    "ID": 23,
+    "BRANCH_ID": 1,
+    "MEDICINE_ID": 1,
+    "QUANTITY": 20,
+    "BATCH_NO": null,
+    "EXPIRY_DATE": null
+  },
+  {
+    "ID": 26,
+    "BRANCH_ID": 41,
+    "MEDICINE_ID": 3,
+    "QUANTITY": 100,
+    "BATCH_NO": null,
+    "EXPIRY_DATE": null
+  },
+  {
+    "ID": 48,
+    "BRANCH_ID": 1,
+    "MEDICINE_ID": 1,
+    "QUANTITY": 200,
+    "BATCH_NO": null,
+    "EXPIRY_DATE": null
+  },
+  {
+    "ID": 49,
+    "BRANCH_ID": 1,
+    "MEDICINE_ID": 3,
+    "QUANTITY": 50,
+    "BATCH_NO": null,
+    "EXPIRY_DATE": null
+  }
+]

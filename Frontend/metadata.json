@@ -1,0 +1,6 @@
+{
+  "name": "PharmaChain Enterprise",
+  "description": "Pharmacy Chain Management System frontend integrated with Node.js, Express, and Oracle Database 21c XE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

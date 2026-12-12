@@ -1,0 +1,32 @@
+[
+  {
+    "ID": 2,
+    "FROM_BRANCH_ID": 3,
+    "TO_BRANCH_ID": 41,
+    "MEDICINE_ID": 3,
+    "QUANTITY": 100,
+    "STATUS": "COMPLETED",
+    "REQUESTED_BY": 21,
+    "TRANSFER_DATE": "2026-12-08T15:24:56.000Z"
+  },
+  {
+    "ID": 21,
+    "FROM_BRANCH_ID": 3,
+    "TO_BRANCH_ID": 41,
+    "MEDICINE_ID": 2,
+    "QUANTITY": 10,
+    "STATUS": "COMPLETED",
+    "REQUESTED_BY": 21,
+    "TRANSFER_DATE": "2026-12-09T10:22:33.000Z"
+  },
+  {
+    "ID": 1,
+    "FROM_BRANCH_ID": 1,
+    "TO_BRANCH_ID": 3,
+    "MEDICINE_ID": 1,
+    "QUANTITY": 20,
+    "STATUS": "PENDING",
+    "REQUESTED_BY": 2,
+    "TRANSFER_DATE": "2026-12-08T15:09:34.000Z"
+  }
+]
